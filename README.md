@@ -4,7 +4,7 @@
 
 ![Kind](https://img.shields.io/badge/Kind-public_copy-0f6b96?style=flat-square)
 ![Edits](https://img.shields.io/badge/Pages-arrive_by_sync_only-0b2a3a?style=flat-square)
-![Changed](https://img.shields.io/badge/Changed-2026--11--23-0c4f70?style=flat-square)
+![Changed](https://img.shields.io/badge/Changed-2026--12--22-0c4f70?style=flat-square)
 ![For](https://img.shields.io/badge/For-visitors-64748b?style=flat-square)
 
 A **procedure** says how an approved thing is done, step by step, so a person or their helper can do it without the
